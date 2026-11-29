@@ -1,0 +1,20 @@
+PORTFÓLIO — GUILHERME ALVES
+
+ESTRUTURA
+- index.html: página principal do portfólio.
+- assets/: imagens dos projetos (Meu Enxoval, Vitalis MedControl, VOLARQ e FEBRACE 2026).
+
+COMO ABRIR
+1. Extraia a pasta/arquivo ZIP inteiro.
+2. Mantenha index.html e a pasta assets juntos, sem renomear a pasta assets.
+3. Abra index.html com Chrome, Edge, Firefox ou outro navegador atualizado.
+
+O QUE FUNCIONA
+- Navegação pelas seções do portfólio.
+- Links e âncoras internos.
+- Link do LinkedIn.
+- Imagens locais dos quatro projetos.
+
+OBSERVAÇÃO
+O site não precisa de instalação, servidor ou bibliotecas externas para ser visualizado.
+O botão do GitHub permanece como “Em breve”, conforme solicitado.
